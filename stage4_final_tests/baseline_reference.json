@@ -1,0 +1,6 @@
+{
+  "variant": "train_median",
+  "constant": 30748.22,
+  "file": "hypotheses_geo_fast/hypothesis2/train_median.pkl.gz",
+  "sha256": "b3661993acd0a4c66d1eca943e321a4251572c0b0b8cbca7e8e6658119855221"
+}
